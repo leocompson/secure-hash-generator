@@ -2,7 +2,7 @@ body {
   margin: 0;
   border: 0;
   padding: 0;
-  font-family: monospace;
+  font-family: system-ui, sans-serif;
 }
 
 div {
@@ -10,7 +10,7 @@ div {
 }
 
 .toolbar {
-  top: 0;
+  top: 2px;
   right: 0;
   z-index: 11;
   position: absolute;
@@ -30,12 +30,12 @@ div {
   cursor: pointer;
   user-select: none;
   text-align: center;
-  font-family: monospace;
+  font-family: system-ui, sans-serif;
   transition: 300ms ease background-color;
 }
 
 .toolbar table tr td:hover {
-  background-color: rgba(0,0,0,0.05);
+  background-color: rgba(0, 0, 0, 0.05);
 }
 
 .toolbar table tr td svg {
@@ -51,8 +51,8 @@ div {
   overflow-y: scroll;
   background-color: #fff;
   height: calc(100vh - 278px);
-  border-top: solid 1px rgba(0,0,0,0.1);
-  border-bottom: solid 1px rgba(0,0,0,0.1);
+  border-top: solid 1px rgba(0, 0, 0, 0.1);
+  border-bottom: solid 1px rgba(0, 0, 0, 0.1);
 }
 
 .result table {
@@ -81,11 +81,11 @@ div {
   text-align: center;
   box-sizing: border-box;
   transition: 300ms ease all;
-  border: solid 1px rgba(0,0,0,0.05);
+  border: solid 1px rgba(0, 0, 0, 0.05);
 }
 
 .result table tr td:hover {
-  background-color: rgba(0,0,0,0.03);
+  background-color: rgba(0, 0, 0, 0.03);
 }
 
 .result .hash {
@@ -103,8 +103,8 @@ div {
   font-size: 13px;
   background-color: #fff;
   vertical-align: middle;
-  font-family: monospace;
   box-sizing: border-box;
+  font-family: system-ui, sans-serif;
 }
 
 .result .name textarea {
@@ -142,7 +142,8 @@ div {
 .fileio table tr td {
   border: 0;
   padding: 0;
-  border-bottom: solid 1px rgba(0,0,0,0.1);
+  border-top: solid 1px rgba(0, 0, 0, 0.1);
+  border-bottom: solid 1px rgba(0, 0, 0, 0.1);
 }
 
 .fileio-td {
@@ -150,7 +151,7 @@ div {
   padding: 0;
   position: relative;
   background-color: #fff;
-  border-right: solid 1px rgba(0,0,0,0.1) !important;
+  border-right: solid 1px rgba(0, 0, 0, 0.1) !important;
   background: #fff url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAABHNCSVQICAgIfAhkiAAAAAlwSFlzAAAPYQAAD2EBqD+naQAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAIvSURBVHic7d2xLgRRGEfx79oRvRCFjgQVkn0QNJ5EIRGyhda7SDyHUiOhYAsiNqEk66psqGTEdUfO+XWT7Jf8i5NMscVESOJKtQeUNhjEVLO5vNj2rnnJz/u7108lNnVJU3tAcf2V2Twe37Q9e51JJxGxV2BRp0zVHqC6DADOAOAMAM4A4AwAzgDgDADOAOAMAM4A4AwAzgDgDADOAOAMAM4A4AwAzgDgDADOAOAMAM4A4AwAzgDgDADOAOAMAM4A4AwAzgDgDADOAOAMAM4A4AwAzgDgDADOAOAMAM4A4AwAzgDgDADOAOAMAM4A4AwAzgDgDADOAOAMAM4A4CafjTs+Xd7JEQc1xxSRUhM5b7S/i/vIMSywqKqcY3i0c7X98Tz5bNxbjvmUol9nVkE5//AuFiJi4Ve3dEBKefbzs68AOAOAMwA4A4AzADgDgDMAOAOAMwA4A4AzALjJfwEppVFEvqg5poScUi/lvPaD08eIuPvtPfWl2y9PtWb8lcHZylxvPH5ofZji5HDraq/ApE7xFQBnAHAGAGcAcAYAZwBwBgBnAHAGAGcAcAYAZwBwBgBnAHAGAGcAcAYAZwBwBgBnAHAGAGcAcAYAZwBwBgBnAHAGAGcAcAYAZwBwBgBnAHAGAGcAcAYAZwBwBgBnAHAGAGcAcAYAZwBwBgBnAHAGAGcAcAYAZwBwBgBnAHAGAGcAcAYA13z/k3/u/HLUW19abXv2Mt2MSsyRpO54BxisNnYwXujbAAAAAElFTkSuQmCC") no-repeat center center;
   background-size: 32px;
 }
@@ -168,8 +169,8 @@ div {
   position: absolute;
   white-space: nowrap;
   pointer-events: none;
-  font-family: monospace;
   text-overflow: ellipsis;
+  font-family: system-ui, sans-serif;
 }
 
 .fileio-td input {
@@ -189,9 +190,9 @@ div {
   position: absolute;
   white-space: nowrap;
   box-sizing: border-box;
-  font-family: monospace;
   text-overflow: ellipsis;
   background-color: transparent;
+  font-family: system-ui, sans-serif;
 }
 
 .fileio-td input:focus {
@@ -211,8 +212,8 @@ div {
   user-select: none;
   position: absolute;
   align-items: center;
-  font-family: monospace;
   justify-content: center;
+  font-family: system-ui, sans-serif;
   transition: 300ms ease background-color;
 }
 
@@ -228,7 +229,7 @@ div {
 
 .textio-td {
   padding: 0;
-  border-left: solid 1px rgba(0,0,0,0.1);
+  border-left: solid 1px rgba(0, 0, 0, 0.1);
 }
 
 .textio-td textarea {
@@ -243,16 +244,16 @@ div {
   font-size: 13px;
   background-color: #fff;
   vertical-align: middle;
-  font-family: monospace;
   box-sizing: border-box;
+  font-family: system-ui, sans-serif;
 }
 
 .selector {
   width: 100%;
   margin: 10px auto;
   background-color: #f1f1f1;
-  border-top: solid 1px rgba(0,0,0,0.1);
-  border-bottom: solid 1px rgba(0,0,0,0.1);
+  border-top: solid 1px rgba(0, 0, 0, 0.1);
+  border-bottom: solid 1px rgba(0, 0, 0, 0.1);
 }
 
 .selector table {
@@ -283,9 +284,9 @@ div {
   letter-spacing: 1px;
   box-sizing: border-box;
   background-color: #fff;
-  font-family: monospace;
   vertical-align: middle;
   border: solid 1px #517edd;
+  font-family: system-ui, sans-serif;
 }
 
 .selector select:focus {
@@ -305,11 +306,11 @@ div {
   min-width: 64px;
   cursor: pointer;
   transition: 300ms ease all;
-  border: solid 1px rgba(0,0,0,0.05);
+  border: solid 1px rgba(0, 0, 0, 0.05);
 }
 
 .selector .button:hover {
-  background-color: rgba(0,0,0,0.1);
+  background-color: rgba(0, 0, 0, 0.1);
 }
 
 .selector .button div {
@@ -343,8 +344,8 @@ div {
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 1px;
-  font-family: monospace;
   text-transform: uppercase;
+  font-family: system-ui, sans-serif;
 }
 
 #generate .b {display: none}
@@ -390,12 +391,15 @@ html[theme='dark'] .toolbar table tr td:hover {
 }
 
 html[theme='dark'] .selector {
-  background-color: #000000;
+  background-color: rgb(255 255 255 / 5%);
+}
+
+html[theme='dark'] .fileio-td .info {
+  color: #b1b1b1;
 }
 
 html[theme='dark'] .selector .info,
-html[theme='dark'] .fileio-td input,
-html[theme='dark'] .fileio-td .info {
+html[theme='dark'] .fileio-td input {
   color: #ebebeb;
 }
 
